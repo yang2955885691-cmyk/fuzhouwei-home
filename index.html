@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="浮昼微的个人导航页。">
+    <meta name="theme-color" content="#101714">
+    <title>浮昼微 / fuzhouwei</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+SC:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="signal-canvas" aria-hidden="true"></canvas>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">F</span>
+        <span>fuzhouwei</span>
+      </a>
+      <nav class="top-nav" aria-label="页面导航">
+        <a href="#now">现在</a>
+        <a href="#links">入口</a>
+        <a href="#notes">札记</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">个人页 / 导航页 / 实验场</p>
+          <h1 id="hero-title">浮昼微</h1>
+          <p class="lead">
+            这里会慢慢变成一个轻量的个人入口：放作品、笔记、链接和一些正在发生的小实验。
+          </p>
+          <div class="hero-actions" aria-label="快捷入口">
+            <a class="button primary" href="#links">查看入口</a>
+            <a class="button secondary" href="#now">看看近况</a>
+          </div>
+        </div>
+        <aside class="signal-card" aria-label="站点状态">
+          <p class="card-label">Status</p>
+          <div class="pulse-row">
+            <span class="pulse"></span>
+            <span>站点已启动</span>
+          </div>
+          <dl class="quick-facts">
+            <div>
+              <dt>Domain</dt>
+              <dd>fuzhouwei.makelove.top</dd>
+            </div>
+            <div>
+              <dt>Mode</dt>
+              <dd>Static page</dd>
+            </div>
+            <div>
+              <dt>Update</dt>
+              <dd>随时可改</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section id="now" class="section split-section">
+        <div>
+          <p class="eyebrow">Now</p>
+          <h2>先把门牌挂起来。</h2>
+        </div>
+        <p>
+          这个页面先作为公开名片和导航入口使用。后面可以接入博客、项目列表、读书笔记、作品集，或者直接做成一个更完整的个人主页。
+        </p>
+      </section>
+
+      <section id="links" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Links</p>
+          <h2>常用入口</h2>
+        </div>
+        <div class="link-grid">
+          <a class="link-card" href="https://linux.do/u/fuzhouwei/summary" target="_blank" rel="noreferrer">
+            <span class="link-kicker">Community</span>
+            <strong>Linux DO</strong>
+            <span>社区主页与动态</span>
+          </a>
+          <a class="link-card muted" href="mailto:hello@example.com">
+            <span class="link-kicker">Contact</span>
+            <strong>邮箱占位</strong>
+            <span>后续替换成你的公开邮箱</span>
+          </a>
+          <a class="link-card muted" href="#notes">
+            <span class="link-kicker">Notes</span>
+            <strong>札记入口</strong>
+            <span>先留位置，等内容长出来</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="notes" class="section notes">
+        <p class="eyebrow">Notes</p>
+        <h2>施工中，但不是空白。</h2>
+        <p>
+          先有一个稳定打开的页面，再逐步把内容搬上来。一个小站最重要的第一步，是它真的能访问。
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> fuzhouwei</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
